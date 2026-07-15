@@ -173,6 +173,8 @@ Executive-level SaaS KPI monitoring dashboard covering:
 - Customer Acquisition vs Churn
 - Active Customer Growth
 
+  ![Executive Overview](images/executive_overview.png)
+
 ### Key Insight
 MRR growth accelerated steadily through 2024 as customer acquisition consistently outpaced churn, though elevated churn volatility in later periods suggests increasing retention pressure.
 
@@ -186,6 +188,8 @@ Customer segmentation and revenue intelligence dashboard covering:
 - Churn rate by industry
 - Billing cycle distribution
 - Acquisition channel mix
+
+  ![Customer Segmentation](images/customer_segmentation.png)
 
 ### Key Insight
 Enterprise and annual-plan customers contribute disproportionately higher revenue while demonstrating healthier retention characteristics.
@@ -201,6 +205,8 @@ Behavioral churn diagnostics dashboard covering:
 - Customer sentiment vs churn
 - Support burden vs churn
 
+  ![Churn Deep Dive](images/churn_deep_dive.png)
+
 ### Key Insight
 Low product adoption, weak customer sentiment, and elevated support dependency emerged as the strongest behavioral indicators of churn risk.
 
@@ -214,30 +220,12 @@ Strategic SaaS retention dashboard covering:
 - Product usage vs revenue
 - Strategic retention recommendations
 
+![Retention Strategy](images/retention_strategy.png)
+
 ### Key Insight
 Retention performance remained relatively stable over time, though acquisition quality and engagement levels significantly influenced long-term customer health outcomes.
 
----
 
-# Dashboard Preview
-
-## Executive Overview
-![Executive Overview](images/executive_overview.png)
-
----
-
-## Customer Segmentation Analysis
-![Customer Segmentation](images/customer_segmentation.png)
-
----
-
-## Customer Churn Risk Analysis
-![Churn Deep Dive](images/churn_deep_dive.png)
-
----
-
-## Retention & Growth Strategy
-![Retention Strategy](images/retention_strategy.png)
 
 ---
 
